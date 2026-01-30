@@ -1,0 +1,27 @@
+[project]
+name = "ai-health-triage-mvp"
+version = "0.1.0"
+description = "Symptom 1-line + 2 questions -> action urgency + department suggestions (MVP)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "httpx>=0.27",
+  "pydantic>=2.6",
+  "torch",          # DeptRecommender가 로드에 사용
+  "transformers>=4.41",
+]
+
+[project.optional-dependencies]
+train = [
+  "datasets>=2.19",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "accelerate>=0.30",
+]
+
+[tool.uv]
+# uv를 쓰면 비워도 되지만, 패키지 소스 지정하고 싶으면 사용
+# index-url = "https://pypi.org/simple"

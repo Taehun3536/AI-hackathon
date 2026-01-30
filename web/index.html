@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>증상 체크</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <h1 class="hero-title">증상 체크</h1>
+      </header>
+
+      <section class="intro">
+        <div class="intro-bar"></div>
+
+        <p class="intro-text">
+          증상을 입력하고 2개 질문에 답하면<br />
+          <b>지금 고려할 선택지</b>를 정리해 드려요.
+          <span class="muted">(의료 진단 아님)</span>
+        </p>
+
+        <div class="intro-bar"></div>
+      </section>
+
+      <!-- app.js가 여기를 step 기반으로 렌더링 -->
+      <main id="app"></main>
+
+      <footer class="footer">© AI Hackathon</footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model artifacts
+artifacts/
+*.bin
+*.safetensors
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
